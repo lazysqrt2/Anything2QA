@@ -1,0 +1,5 @@
+{
+  "name": "Anything2QA",
+  "description": "Instantly convert PDF, Text, or Markdown documents into interactive Q&A quizzes using AI. Supports OpenAI-compatible backends.",
+  "requestFramePermissions": []
+}
